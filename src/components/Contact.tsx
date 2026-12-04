@@ -52,15 +52,6 @@ export default function Contact() {
               <WhatsAppIcon className="size-5" />
               {contact.whatsappLabel}
             </a>
-            <a
-              href={contact.twoGisUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 rounded-full border border-white/20 px-6 py-4 text-base font-semibold text-foreground transition-colors hover:border-white/40 hover:bg-white/5"
-            >
-              <MapPinIcon className="size-5" />
-              {contact.twoGisLabel}
-            </a>
           </div>
         </div>
       </div>

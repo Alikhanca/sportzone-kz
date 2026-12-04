@@ -44,16 +44,6 @@ export default function Hero() {
             {hero.secondaryCta.label}
           </a>
         </div>
-
-        <dl className="mt-12 grid max-w-lg grid-cols-3 gap-4 border-t border-white/10 pt-6">
-          {hero.stats.map((stat) => (
-            <div key={stat.label}>
-              <dt className="sr-only">{stat.label}</dt>
-              <dd className="text-xl font-bold text-foreground sm:text-2xl">{stat.value}</dd>
-              <dd className="mt-1 text-xs text-muted sm:text-sm">{stat.label}</dd>
-            </div>
-          ))}
-        </dl>
       </div>
     </section>
   );

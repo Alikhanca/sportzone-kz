@@ -5,7 +5,7 @@
  * Акцентный цвет — переменная --accent в src/app/globals.css.
  */
 
-const whatsappNumber = "77000000000"; // фейковый номер, только цифры
+const whatsappNumber = "70000000000"; // заведомо нерабочий номер (код 000 не выдаётся), только цифры
 
 export function whatsappLink(message: string): string {
   return `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
@@ -22,7 +22,7 @@ export const store = {
       "Экипировка для бега, футбола, фитнеса, единоборств, зимнего спорта и туризма. Демонстрационный сайт.",
   },
 
-  demoBanner: "Демо-данные: товары, цены и контакты вымышлены",
+  demoBanner: "Демо-сайт: товары, цены, контакты и условия вымышлены",
 
   nav: [
     { label: "Категории", href: "#categories" },
@@ -49,11 +49,6 @@ export const store = {
       src: "/images/hero.jpg",
       alt: "Бегун на утренней пробежке в парке",
     },
-    stats: [
-      { value: "6", label: "категорий" },
-      { value: "1 день", label: "доставка по Алматы" },
-      { value: "14 дней", label: "на обмен и возврат" },
-    ],
   },
 
   sections: {
@@ -70,21 +65,19 @@ export const store = {
     contact: {
       title: "Контакты",
       subtitle:
-        "Ответим на вопросы, поможем с размером и оформим заказ прямо в мессенджере.",
+        "Поможем с размером и ответим на вопросы в мессенджере.",
     },
   },
 
   contact: {
-    phoneDisplay: "+7 (700) 000-00-00",
-    phoneHref: "tel:+77000000000",
+    phoneDisplay: "+7 (000) 000-00-00 (пример)",
+    phoneHref: "tel:+70000000000",
     address: "г. Алматы, ул. Примерная, 1 (пример)",
-    hours: "Ежедневно с 10:00 до 21:00",
+    hours: "Ежедневно с 10:00 до 21:00 (пример)",
     whatsappLabel: "Написать в WhatsApp",
     whatsappUrl: whatsappLink(
       "Здравствуйте! Хочу проконсультироваться по товарам SportZone KZ.",
     ),
-    twoGisLabel: "Открыть в 2GIS",
-    twoGisUrl: "https://2gis.kz/almaty", // заглушка
     labels: {
       phone: "Телефон",
       address: "Адрес",
