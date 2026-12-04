@@ -20,6 +20,13 @@ export const store = {
     title: "SportZone KZ — спорттовары в Алматы",
     description:
       "Экипировка для бега, футбола, фитнеса, единоборств, зимнего спорта и туризма. Демонстрационный сайт.",
+    locale: "ru_KZ",
+    ogImage: {
+      src: "/images/hero.jpg",
+      width: 1200,
+      height: 1195,
+      alt: "SportZone KZ — бегун на утренней пробежке в парке",
+    },
   },
 
   demoBanner: "Демо-сайт: товары, цены, контакты и условия вымышлены",
